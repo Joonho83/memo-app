@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import '@uiw/react-md-editor/markdown-editor.css';
 
 :root {
   --background: #ffffff;
@@ -38,4 +39,96 @@ body {
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+/* MDEditor 커스터마이징 */
+.w-md-editor {
+  background-color: #ffffff !important;
+}
+
+.w-md-editor-text-input,
+.w-md-editor-text-container,
+.w-md-editor-text {
+  background-color: #ffffff !important;
+  color: #374151 !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+.w-md-editor-preview {
+  background-color: #f9fafb !important;
+  padding: 16px !important;
+}
+
+.w-md-editor-bar {
+  background-color: #f3f4f6 !important;
+  border-bottom: 1px solid #e5e7eb !important;
+}
+
+.w-md-editor-bar svg {
+  color: #6b7280 !important;
+}
+
+.w-md-editor-bar button:hover {
+  background-color: #e5e7eb !important;
+}
+
+.w-md-editor.w-md-editor-focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* 마크다운 뷰어 스타일링 */
+.wmde-markdown {
+  background-color: transparent !important;
+  color: #374151 !important;
+}
+
+.wmde-markdown h1,
+.wmde-markdown h2,
+.wmde-markdown h3,
+.wmde-markdown h4,
+.wmde-markdown h5,
+.wmde-markdown h6 {
+  color: #111827 !important;
+  margin-top: 1.5em !important;
+  margin-bottom: 0.5em !important;
+}
+
+.wmde-markdown p {
+  margin-bottom: 1em !important;
+  line-height: 1.6 !important;
+}
+
+.wmde-markdown pre {
+  background-color: #f3f4f6 !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 6px !important;
+  padding: 12px !important;
+  margin: 1em 0 !important;
+}
+
+.wmde-markdown code {
+  background-color: #f3f4f6 !important;
+  color: #e11d48 !important;
+  padding: 2px 4px !important;
+  border-radius: 3px !important;
+  font-size: 0.875em !important;
+}
+
+.wmde-markdown blockquote {
+  border-left: 4px solid #e5e7eb !important;
+  margin: 1em 0 !important;
+  padding-left: 1em !important;
+  color: #6b7280 !important;
+}
+
+.wmde-markdown ul,
+.wmde-markdown ol {
+  margin: 1em 0 !important;
+  padding-left: 2em !important;
+}
+
+.wmde-markdown li {
+  margin-bottom: 0.5em !important;
 }
